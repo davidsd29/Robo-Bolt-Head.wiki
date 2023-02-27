@@ -33,3 +33,14 @@ After I got the feedback I started looking for images of robot so I had inspirat
 
 After I had my examples I have been working on designing my robot. For this I also started from scratch. So that I could keep the structure of my code clear and readable. 
 If you want to see my code you could ckeck it in my repository or in my wiki in the [code file](https://github.com/davidsd29/Robo-Bolt-Head/wiki/code)
+
+### Result
+This was my result after designing my robot. I had chosen simple random colors at first and then I started looking into gradient. I wanted to give my robot a metallic vibe and that's where color overflow came in. The best thing you can use for this is a gradient. In fact, I used linear-gradient for this.
+
+After I added the color my robot was still very flat. To give it more of a 3D effect I added some shading, which brought my robot to life
+
+| Normal  | Color   | Shading  |
+|---|---|---|
+|   ![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/robo-normal.png)  |  
+![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/robo-color.png)   |   
+![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/robo-shading.png) |
