@@ -3,7 +3,7 @@
 
 ## Interactions
 * [Interaction](https://github.com/davidsd29/Robo-Bolt-Head/wiki/Interaction)
-* [Animations](https://github.com/davidsd29/Robo-Bolt-Head/wiki/Animations)
+* [Animations](https://github.com/davidsd29/Robo-Bolt-Head/wiki/Animation)
 
 ## Process
 * [Journey](https://github.com/davidsd29/Robo-Bolt-Head/wiki/Process)
