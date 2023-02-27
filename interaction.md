@@ -72,7 +72,7 @@ These I added. When the user is on an element it gets a light blue border and wh
 
 | Focus Normal  | Focus Checked   |
 |---|---|
-|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/focus.PNG" alt="Focus state normal" width="200" height="200"/> |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/focus-checked.PNG" alt="Focus state button :checked" width="200" height="200"/> |
+|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/focus.PNG" alt="Focus state normal" width="200" height="50"/> |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/focus-checked.PNG" alt="Focus state button :checked" width="200" height="50"/> |
 
 
 All of the animations you can find in the [animation file](https://github.com/davidsd29/Robo-Bolt-Head/wiki/animation).

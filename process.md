@@ -4,7 +4,7 @@ I wanted the screen to be straight up and the control panel angled in 3D towards
 
 | Inspiration  | Sketch   | Result  |
 |---|---|---|
-|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/cockpit/cockpit.jpg" alt="Cockpit inspiration image" width="200" height="200"/>  | <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/cockpit/cockpit-sketch.png" alt="Cockpit sketch" width="200" height="200"/>  |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/cockpit/build.png" alt="Cockpit base build" width="200" height="200"/>  |
+|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/cockpit/cockpit.jpg" alt="Cockpit inspiration image" width="200" height="200"/>  | <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/cockpit/cockpit-sketch.jpg" alt="Cockpit sketch" width="200" height="200"/>  |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/cockpit/build.png" alt="Cockpit base build" width="200" height="200"/>  |
 
 After I made the base I wanted to start making the control panel. To see how it would look, knewing roughly what I wanted through my sketch, so that worked out well.
 ___
@@ -60,7 +60,7 @@ I also changed a few small things like giving the robot more character by making
 
 | Before  | After   |
 |---|---|
-|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/build2-before.png" alt="The robot before adding other elements" width="200" height="200"/> |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/build2-after.png" alt="The robot after adding new changes" width="200" height="200"/> |
+|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/build2-before.png" alt="The robot before adding other elements" width="150" height="200"/> |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/build2-after.png" alt="The robot after adding new changes" width="150" height="200"/> |
 
 ## Robot vault
 
@@ -71,13 +71,13 @@ To make my motherboard I looked for inspiration on the internet. I used this ima
 
 | Image  | First Version   | Second Version  |
 |---|---|---|
-|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/motherboard.jpg" alt="motherboard images  used as inspiration" width="200" height="200"/>  |  <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/motherboard-version1.png" alt="First version to of motherboard" width="200" height="200"/>   |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/motherboard-version2.png" alt="Second version to of motherboard" width="200" height="200"/> |
+|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/motherboard.jpg" alt="motherboard images  used as inspiration" width="200" height="130"/>  |  <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/motherboard-version1.png" alt="First version to of motherboard" width="200" height="130"/>   |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/motherboard-version2.PNG" alt="Second version to of motherboard" width="200" height="130"/> |
 
 In my motherboard I applied a slider. I did this because I also wanted to take on that challenge. Unfortunately, to use the slider you need javascript. This was already written for us and we were not allowed to modify it. What the piece of javascript does is it gives a data-attribute to the html element linked in the slider.js with the value of the slider. 
 
 You can put this value in a custom property and read it out on an element. I chose to do it on the eyes of my robot. The value of the slider determines where the eyes face on the x axis.
 
-<img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/code-piece.png" alt="A visual piece of code of the discription above" width="200" height="200"/>
+<img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/code-piece.png" alt="A visual piece of code of the discription above" width="200" height="40"/>
 
 ### Gradient
 
@@ -85,7 +85,7 @@ In my project I wanted to work even more with gradient because I knew you could 
 
 | Eyes  | Body Color  | Hands |
 |---|---|---|
-|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/eyes.png" alt="motherboard images  used as inspiration" width="200" height="200"/>  |  <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/body.png" alt="First version to of motherboard" width="200" height="200"/>   |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/hands.png" alt="Second version to of motherboard" width="200" height="200"/> |
+|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/eyes.png" alt="motherboard images  used as inspiration" width="200" height="200"/>  |  <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/body.png" alt="First version to of motherboard" width="150" height="100"/>   |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/hands.png" alt="Second version to of motherboard" width="200" height="50"/> |
 
 Then I had t at a workshop from Sanne t'hooft about gradients. I learned that you can put gradient on top of each other. I wanted to apply this right away. I checked out his work and gave myself a challenge to imitate him. Make a background with 1 HTML element.
 Took the inspiration from sanne's code pen where he had made a switch with only gradients. So this seemed like a perfect challenge to me.
@@ -96,7 +96,7 @@ This is his [code pen](https://codepen.io/shooft/pen/KKBYpba).
 
 | Gradient Sketch  | Gradient Build   |
 |---|---|
-|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/gradient-sketch.jpg" alt="A Sektch of the background for my project" width="200" height="200"/> |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/gradient.png" alt="The background gradient result" width="200" height="200"/> |
+|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/gradient-sketch.jpeg" alt="A Sektch of the background for my project" width="200" height="200"/> |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/gradient.png" alt="The background gradient result" width="200" height="160"/> |
 
 I first sketched out my design and then started coding. I calculated the position with calc. With this I took the full width minus an x number of em to position it. This way it stays where it should.
 

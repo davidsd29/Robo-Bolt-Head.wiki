@@ -7,7 +7,7 @@ The most important of the final assignment is that you are not allowed to use cl
 
 For my assignment I had several ideas such as a cockpit, futuristic car and an old-fashioned phone.
 
-| Cockpit  | futuristic car   | old-fashioned phone  |
+| Cockpit  | Futuristic Car   | Old-fashioned Phone  |
 |---|---|---|
 <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/cockpit/cockpit.jpg" alt="First assignment idea: cockpit" width="200" height="200"/>  | <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/car.jpg" alt="Second assignment idea: futuristic car" width="200" height="200"/>   | <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/old-phone.jpg" alt="Third assignment idea: old phone" width="200" height="200"/>|
 
