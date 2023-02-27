@@ -1,15 +1,18 @@
-To see which feature I am going to build and to get an idea of ​​what I am going to make I have written 4 job stories:
+I chose the modular control panel as my final assignment. Because I wanted to learn as much as possible about the CSS selectors and how to use them.
+The goal was to make a control panel that works -> each function should control something. You can make up the functions and layout yourself. 
+The control panel must be able to function without the use of Javascript, there is one exception here; a slider. If you want to use a slider you may use a pre-written script.
+The most important of the final assignment is that you are not allowed to use classes and IDs. This means that you may only use the CSS selectors.
 
-1. When I see an intresting anime, I want to save it in my list, so I can watch it later.
-2. When I have multipule animes, I want to share my list, so my friends can watch them ass wel.
-3. When I have an account, I want to login, so I can have acces to my list.
-4. When I have seen an anime, I want to rate it, so I can share my opninon
-5. When I have an anime list, I want to move my anime's up en down in my list, so i can put my favorite first.
+## Ideas & Concept
+For my assignment I had several ideas such as a cockpit, futuristic car and an old-fashioned phone.
 
-## Chosen Job story
+| Cockpit  | futuristic car   | old-fashioned phone  |
+|---|---|---|
+|   ![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit.jpg)  |  
+![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/car.jpg)   |   
+![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/old-phone.jpg) |
 
-The job list that I have chosen are number 1 and 5.
-I chose this stories because I've never done this before. I see this as a good challenge to improve my skills. When I have finished the chosen stories and have time left, I will also add 3.
+I had chosen the cockpit because my seemed like a fun idea and I thought I could do a lot with the views based on the buttons. 
+After I had decided on this I started coding. How it went can be found in my [process](https://github.com/davidsd29/Robo-Bolt-Head/wiki/process).
 
-## Chosen feature
-The features I have chosen is like and filter. The user is presented with a list of different animes. He must be able to categorize these so that he only gets animes from the category he has selected. the user must be able to like his wanted anime. By liking it is added to his list.
+
