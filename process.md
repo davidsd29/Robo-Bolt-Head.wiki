@@ -1,0 +1,35 @@
+I started my assignment by first seeing what I could get out of my sample image. I had drawn out a base so I knew approximately what I needed.
+I wanted the screen to be straight up and the control panel angled in 3D towards the viewer.
+
+
+| Inspiration  | Sketch   | Result  |
+|---|---|---|
+|   ![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit/cockpit.jpg)  |  
+![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit/cockpit-sketch.png)   |   
+![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit/cockpit1.png) |
+
+After I made the base I wanted to start making the control panel. To see how it would look, knewing roughly what I wanted through my sketch, so that worked out well.
+![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit/control-panel.PNG)
+
+## Rebuilding cockpit
+While making the base and control panel I noticed that I didn't really enjoy making a cockpit and didn't think it looked good.
+
+The longer I looked at my control panel the more I thought it looked like a robot. And then I switched ideas. I had decided to make a robot instead of a cockpit. The idea already made me excited and wanted to start working on it right away. And rebuilt it the same day.
+
+|![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/robot-sketch.jpg)| 
+![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/robot1.PNG)|
+
+### Interaction
+After I created the base of my robot, I had also created a few interactions with it. These could be found in my [interaction file](https://github.com/davidsd29/Robo-Bolt-Head/wiki/interaction).
+
+### First feedback
+My teacher loved my idea and also the interaction I had created. He thought I was doing a good job but did have one comment. Since I was making a robot he thought my "robot" didn't really look like a robot. And wanted me to make it look more like a robot. And also placed the position of my element better, in a position that would be more appropriate for a robot. I took note of this and started working on it.
+
+## designing robot
+After I got the feedback I started looking for images of robot so I had inspiration for my robot. These were the images I used to design my robot.
+
+|![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/inspiration1.png)| 
+![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/inspiration2.png)|
+
+After I had my examples I have been working on designing my robot. For this I also started from scratch. So that I could keep the structure of my code clear and readable. 
+If you want to see my code you could ckeck it in my repository or in my wiki in the [code file](https://github.com/davidsd29/Robo-Bolt-Head/wiki/code)
