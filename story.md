@@ -4,15 +4,13 @@ The control panel must be able to function without the use of Javascript, there 
 The most important of the final assignment is that you are not allowed to use classes and IDs. This means that you may only use the CSS selectors.
 
 ## Ideas & Concept
+
 For my assignment I had several ideas such as a cockpit, futuristic car and an old-fashioned phone.
 
 | Cockpit  | futuristic car   | old-fashioned phone  |
 |---|---|---|
-|   ![First assignment idea: cockpit](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit.jpg)  |  
-![Second assignment idea: futuristic car](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/car.jpg)   |   
-![Third assignment idea: old phone](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/old-phone.jpg) |
+<img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/cockpit/cockpit.jpg" alt="First assignment idea: cockpit" width="200" height="200"/>  | <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/car.jpg" alt="Second assignment idea: futuristic car" width="200" height="200"/>   | <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/old-phone.jpg" alt="Third assignment idea: old phone" width="200" height="200"/>|
+
 
 I had chosen the cockpit because my seemed like a fun idea and I thought I could do a lot with the views based on the buttons. 
 After I had decided on this I started coding. How it went can be found in my [process](https://github.com/davidsd29/Robo-Bolt-Head/wiki/process).
-
-

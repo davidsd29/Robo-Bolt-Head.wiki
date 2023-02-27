@@ -1,3 +1,13 @@
+<style>
+        /* Wiki */
+    img {
+        height: 10em;
+        width: 10em;
+        object-fit: contain;
+    }
+</style>
+
+
 ``` html
 
 <body>
