@@ -48,7 +48,7 @@ After I added the color my robot was still very flat. To give it more of a 3D ef
 
 | Normal  | Color   | Shading  |
 |---|---|---|
-|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/robo-normal.png" alt="First result after designing new robot" width="200" height="200"/>  |  <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/robo-color.png" alt="Sencond result adding wanted color to the robot design" width="200" height="200"/>   |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/robo-shading.png" alt="Last result after adding shading to the robot design" width="200" height="200"/> |
+|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/robo-normal.png" alt="First result after designing new robot" width="150" height="200"/>  |  <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/robo-color.png" alt="Sencond result adding wanted color to the robot design" width="150" height="200"/>   |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/robo-shading.png" alt="Last result after adding shading to the robot design" width="150" height="200"/> |
 
 ## Building version 3
 
@@ -85,7 +85,7 @@ In my project I wanted to work even more with gradient because I knew you could 
 
 | Eyes  | Body Color  | Hands |
 |---|---|---|
-|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/eyes.png" alt="motherboard images  used as inspiration" width="200" height="200"/>  |  <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/body.png" alt="First version to of motherboard" width="150" height="100"/>   |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/hands.png" alt="Second version to of motherboard" width="200" height="50"/> |
+|   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/eyes.png" alt="motherboard images  used as inspiration" width="200" height="200"/>  |  <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/body.png" alt="First version to of motherboard" width="150" height="200"/>   |   <img src="https://github.com/davidsd29/Robo-Bolt-Head/blob/main/img/wiki/robot/build2/hands.png" alt="Second version to of motherboard" width="200" height="50"/> |
 
 Then I had t at a workshop from Sanne t'hooft about gradients. I learned that you can put gradient on top of each other. I wanted to apply this right away. I checked out his work and gave myself a challenge to imitate him. Make a background with 1 HTML element.
 Took the inspiration from sanne's code pen where he had made a switch with only gradients. So this seemed like a perfect challenge to me.
