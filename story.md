@@ -8,9 +8,9 @@ For my assignment I had several ideas such as a cockpit, futuristic car and an o
 
 | Cockpit  | futuristic car   | old-fashioned phone  |
 |---|---|---|
-|   ![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit.jpg)  |  
-![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/car.jpg)   |   
-![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/old-phone.jpg) |
+|   ![First assignment idea: cockpit](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit.jpg)  |  
+![Second assignment idea: futuristic car](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/car.jpg)   |   
+![Third assignment idea: old phone](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/old-phone.jpg) |
 
 I had chosen the cockpit because my seemed like a fun idea and I thought I could do a lot with the views based on the buttons. 
 After I had decided on this I started coding. How it went can be found in my [process](https://github.com/davidsd29/Robo-Bolt-Head/wiki/process).

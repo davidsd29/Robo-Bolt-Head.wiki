@@ -4,20 +4,20 @@ I wanted the screen to be straight up and the control panel angled in 3D towards
 
 | Inspiration  | Sketch   | Result  |
 |---|---|---|
-|   ![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit/cockpit.jpg)  |  
-![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit/cockpit-sketch.png)   |   
-![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit/cockpit1.png) |
+|   ![cockpit inspiration image](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit/cockpit.jpg)  |  
+![cockpit sketch](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit/cockpit-sketch.png)   |   
+![cockpit base build](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit/cockpit1.png) |
 
 After I made the base I wanted to start making the control panel. To see how it would look, knewing roughly what I wanted through my sketch, so that worked out well.
-![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit/control-panel.PNG)
+![ockpit controle panel](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/cockpit/control-panel.PNG)
 
 ## Rebuilding cockpit
 While making the base and control panel I noticed that I didn't really enjoy making a cockpit and didn't think it looked good.
 
 The longer I looked at my control panel the more I thought it looked like a robot. And then I switched ideas. I had decided to make a robot instead of a cockpit. The idea already made me excited and wanted to start working on it right away. And rebuilt it the same day.
 
-|![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/robot-sketch.jpg)| 
-![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/robot1.PNG)|
+|![first robot sketch](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/robot-sketch.jpg)| 
+![first robot build](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/robot1.PNG)|
 
 ### Interaction
 After I created the base of my robot, I had also created a few interactions with it. These could be found in my [interaction file](https://github.com/davidsd29/Robo-Bolt-Head/wiki/interaction).
@@ -28,8 +28,8 @@ My teacher loved my idea and also the interaction I had created. He thought I wa
 ## designing robot
 After I got the feedback I started looking for images of robot so I had inspiration for my robot. These were the images I used to design my robot.
 
-|![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/inspiration1.png)| 
-![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/inspiration2.png)|
+|![1 of the inspiration images i used for designing my robot](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/inspiration1.png)| 
+![1 of the inspiration images i used for designing my robot](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/inspiration2.png)|
 
 After I had my examples I have been working on designing my robot. For this I also started from scratch. So that I could keep the structure of my code clear and readable. 
 If you want to see my code you could ckeck it in my repository or in my wiki in the [code file](https://github.com/davidsd29/Robo-Bolt-Head/wiki/code)
@@ -41,6 +41,6 @@ After I added the color my robot was still very flat. To give it more of a 3D ef
 
 | Normal  | Color   | Shading  |
 |---|---|---|
-|   ![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/robo-normal.png)  |  
-![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/robo-color.png)   |   
-![](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/robo-shading.png) |
+|   ![first result after designing new robot](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/robo-normal.png)  |  
+![sencond rwsult adding wanted color to the robot design](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/robo-color.png)   |   
+![last result after adding shading to the robot design](https://github.com/davidsd29/Robo-Bolt-Head/img/wiki/robot/robo-shading.png) |
