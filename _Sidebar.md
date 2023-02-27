@@ -1,16 +1,16 @@
 ## Concept
-* [Ideas & Concept](https://github.com/davidsd29/Robo-Bolt-Head/wiki/story)
+* [Ideas & Concept](https://github.com/davidsd29/Robo-Bolt-Head/wiki/Story)
 
 ## Interactions
-* [Interaction](https://github.com/davidsd29/Robo-Bolt-Head/wiki/interaction)
-* [Animations](https://github.com/davidsd29/Robo-Bolt-Head/wiki/animations)
+* [Interaction](https://github.com/davidsd29/Robo-Bolt-Head/wiki/Interaction)
+* [Animations](https://github.com/davidsd29/Robo-Bolt-Head/wiki/Animations)
 
 ## Process
-* [Journey](https://github.com/davidsd29/Robo-Bolt-Head/wiki/process)
-* [Code](https://github.com/davidsd29/Robo-Bolt-Head/wiki/code)
+* [Journey](https://github.com/davidsd29/Robo-Bolt-Head/wiki/Process)
 
-## Notes
-* [Gest Speaker](https://github.com/davidsd29/Robo-Bolt-Head/wiki/notes)
+## Code
+* [Custom properties CSS](https://github.com/davidsd29/Robo-Bolt-Head/wiki/Properties)
+* [HTML](https://github.com/davidsd29/Robo-Bolt-Head/wiki/Code)
 
 ## Meta 
-* [Resources](https://github.com/davidsd29/Robo-Bolt-Head/wiki/resources)
+* [Resources](https://github.com/davidsd29/Robo-Bolt-Head/wiki/Resources)
